@@ -1,0 +1,22 @@
+# Copyright 2016 The Fuchsia Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+config("glog_config") {
+  visibility = [ ":*" ]
+  include_dirs = [ "src" ]
+}
+
+static_library("glog") {
+  testonly = true
+  sources = [
+    "src/demangle.cc",
+    "src/logging.cc",
+    "src/raw_logging.cc",
+    "src/signalhandler.cc",
+    "src/symbolize.cc",
+    "src/utilities.cc",
+    "src/vlog_is_on.cc",
+  ]
+  public_configs = [ ":glog_config" ]
+}
