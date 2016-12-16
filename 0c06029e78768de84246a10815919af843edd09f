@@ -33,6 +33,23 @@
       "revId": "0c06029e78768de84246a10815919af843edd09f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a51fff3_99db7f3b",
+        "filename": "BUILD.gn",
+        "patchSetId": 4
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2016-12-16T08:40:45Z",
+      "side": 1,
+      "message": "This is not true, I believe in this case we should copy the entire license into this as in https://fuchsia.googlesource.com/third_party/gtest/+/master/BUILD.gn",
+      "revId": "0c06029e78768de84246a10815919af843edd09f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
