@@ -46,4 +46,9 @@ static_library("glog") {
   deps = [
     "//third_party/gflags",
   ]
+
+  if (current_os == "linux") {
+    defines = [ "HAVE_SYSCALL_H" ]
+    cflags_cc = [ "-Wno-sign-compare" ]
+  }
 }
