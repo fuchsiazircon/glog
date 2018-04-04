@@ -83,7 +83,11 @@
 #define HAVE_STRING_H 1
 
 /* Define to 1 if you have the <syscall.h> header file. */
+#if defined(__Fuchsia__)
 /* undef HAVE_SYSCALL_H */
+#else
+#define HAVE_SYSCALL_H 1
+#endif
 
 /* Define to 1 if you have the <syslog.h> header file. */
 #define HAVE_SYSLOG_H 1
@@ -92,7 +96,11 @@
 #define HAVE_SYS_STAT_H 1
 
 /* Define to 1 if you have the <sys/syscall.h> header file. */
-/* #undef HAVE_SYS_SYSCALL_H */
+#if defined(__Fuchsia__)
+/* undef HAVE_SYS_SYSCALL_H */
+#else
+#define HAVE_SYS_SYSCALL_H 1
+#endif
 
 /* Define to 1 if you have the <sys/time.h> header file. */
 #define HAVE_SYS_TIME_H 1
@@ -101,7 +109,11 @@
 #define HAVE_SYS_TYPES_H 1
 
 /* Define to 1 if you have the <sys/ucontext.h> header file. */
+#if defined(__APPLE__)
+/* #undef HAVE_SYS_UCONTEXT_H */
+#else
 #define HAVE_SYS_UCONTEXT_H 1
+#endif
 
 /* Define to 1 if you have the <sys/utsname.h> header file. */
 #define HAVE_SYS_UTSNAME_H 1
