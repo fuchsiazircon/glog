@@ -238,15 +238,8 @@ bool PidHasChanged() {
 }
 
 pid_t GetTID() {
-  // On Linux, and MacOSX prior to 10.12, we try to use gettid(). On
-  // MacOSX 10.12 and later, we use pthread_threadid_np instead, as
-  // syscall is deprecated.
+  // On Linux and MacOSX, we try to use gettid().
 #if defined OS_LINUX || defined OS_MACOSX
-#if MAC_OS_X_VERSION_MAX_ALLOWED >= MAC_OS_X_VERSION_10_12
-  uint64_t tid;
-  pthread_threadid_np(nullptr, &tid);
-  return static_cast<pid_t>(tid);
-#else
 #ifndef __NR_gettid
 #ifdef OS_MACOSX
 #define __NR_gettid SYS_gettid
@@ -268,7 +261,6 @@ pid_t GetTID() {
     // the value change to "true".
     lacks_gettid = true;
   }
-#endif  // MAC_OS_X_VERSION_MAX_ALLOWED >= MAC_OS_X_VERSION_10_12
 #endif  // OS_LINUX || OS_MACOSX
 
   // If gettid() could not be used, we use one of the following.
