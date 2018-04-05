@@ -22,6 +22,30 @@
       "revId": "10986df8f51dd1dc6c7f967e0a46947794dc3c7c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "78e7ba98_8aec1c27",
+        "filename": "src/utilities.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 5020
+      },
+      "writtenOn": "2018-04-05T19:14:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "86c447d5_283b2b75",
+      "range": {
+        "startLine": 241,
+        "startChar": 26,
+        "endLine": 241,
+        "endChar": 48
+      },
+      "revId": "10986df8f51dd1dc6c7f967e0a46947794dc3c7c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
