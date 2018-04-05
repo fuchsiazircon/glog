@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "86c447d5_283b2b75",
+        "filename": "src/utilities.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2018-04-05T18:04:46Z",
+      "side": 1,
+      "message": "This isn\u0027t accurate any more.",
+      "range": {
+        "startLine": 241,
+        "startChar": 26,
+        "endLine": 241,
+        "endChar": 48
+      },
+      "revId": "10986df8f51dd1dc6c7f967e0a46947794dc3c7c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
