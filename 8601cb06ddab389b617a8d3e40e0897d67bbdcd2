@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0d4501ca_b1345013",
+        "filename": "src/utilities.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2018-04-06T05:32:26Z",
+      "side": 1,
+      "message": "Is there a reason you used defined(OS_MACOSX) instead of defined OS_MACOSX to match the rest of the file?",
+      "revId": "8601cb06ddab389b617a8d3e40e0897d67bbdcd2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
