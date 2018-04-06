@@ -34,6 +34,24 @@
       "revId": "8601cb06ddab389b617a8d3e40e0897d67bbdcd2",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "411611e9_5c6f3659",
+        "filename": "src/utilities.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2018-04-06T21:17:14Z",
+      "side": 1,
+      "message": "That seems reasonable. I don\u0027t really have a strong opinion about it, so go ahead and leave it if you want.",
+      "parentUuid": "d65bd8d7_03b0072f",
+      "revId": "8601cb06ddab389b617a8d3e40e0897d67bbdcd2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
