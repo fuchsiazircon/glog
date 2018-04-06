@@ -16,6 +16,24 @@
       "revId": "8601cb06ddab389b617a8d3e40e0897d67bbdcd2",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d65bd8d7_03b0072f",
+        "filename": "src/utilities.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 5020
+      },
+      "writtenOn": "2018-04-06T21:14:01Z",
+      "side": 1,
+      "message": "Nope. I did add parens separating the \u0026\u0026 parts, though, since I\u0027ve zero desire to reason about precedence between defined, \u0026\u0026 , and \u003e\u003d in the preprocessor :)",
+      "parentUuid": "0d4501ca_b1345013",
+      "revId": "8601cb06ddab389b617a8d3e40e0897d67bbdcd2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
