@@ -396,7 +396,11 @@ if (WIN32 AND HAVE_SNPRINTF)
     HAVE_SNPRINTF)
 endif (WIN32 AND HAVE_SNPRINTF)
 
-if (gflags_FOUND)
+# Note(rudominer) cobalt_gflags_DIR is defined in Cobalt's CMakeLists.txt file.
+if (DEFINED cobalt_gflags_DIR)
+  target_include_directories (glog PUBLIC ${cobalt_gflags_DIR}/include)
+  target_link_libraries (glog PUBLIC ${cobalt_gflags_DIR}/lib/libgflags.a)
+elseif (gflags_FOUND)
   target_include_directories (glog PUBLIC $<BUILD_INTERFACE:${gflags_INCLUDE_DIR}>)
   target_link_libraries (glog PUBLIC ${gflags_LIBRARIES})
 
@@ -404,7 +408,7 @@ if (gflags_FOUND)
     # Don't use __declspec(dllexport|dllimport) if this is a static build
     targeT_compile_definitions (glog PUBLIC GFLAGS_DLL_DECLARE_FLAG= GFLAGS_DLL_DEFINE_FLAG=)
   endif (NOT BUILD_SHARED_LIBS)
-endif (gflags_FOUND)
+endif (DEFINED cobalt_gflags_DIR)
 
 set_target_properties (glog PROPERTIES VERSION ${GLOG_MAJOR_VERSION})
 set_target_properties (glog PROPERTIES SOVERSION ${GLOG_VERSION})
