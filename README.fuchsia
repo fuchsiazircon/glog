@@ -1,5 +1,7 @@
 Name: Google logging module
-Upstream git: https://github.com/google/glog
+License: BSD
+License File: COPYING
+Upstream Git: https://github.com/google/glog
 Description:
 
 A C++ implementation of the Google logging module.
