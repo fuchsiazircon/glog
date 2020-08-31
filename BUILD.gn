@@ -43,12 +43,11 @@ static_library("glog") {
     "src/vlog_is_on.cc",
   ]
   public_configs = [ ":glog_config" ]
-  deps = [
-    "//third_party/gflags",
-  ]
+  deps = [ "//third_party/gflags" ]
 
   if (current_os == "linux") {
     defines = [ "HAVE_SYSCALL_H" ]
     cflags_cc = [ "-Wno-sign-compare" ]
   }
+  cflags = [ "-Wno-conversion" ]
 }
