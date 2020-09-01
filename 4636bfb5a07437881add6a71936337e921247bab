@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7433d6af_98de52f1",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2020-09-01T17:17:47Z",
+      "side": 1,
+      "message": "Can we just use `-Wno-conversion` directly? We tried to keep this file independently usable from the Fuchsia build.",
+      "revId": "4636bfb5a07437881add6a71936337e921247bab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
