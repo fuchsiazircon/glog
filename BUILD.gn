@@ -51,4 +51,5 @@ static_library("glog") {
     defines = [ "HAVE_SYSCALL_H" ]
     cflags_cc = [ "-Wno-sign-compare" ]
   }
+  configs += [ "//build/config:Wno-conversion" ]
 }
