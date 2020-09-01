@@ -49,6 +49,9 @@ static_library("glog") {
 
   if (current_os == "linux") {
     defines = [ "HAVE_SYSCALL_H" ]
-    cflags_cc = [ "-Wno-sign-compare" ]
+    cflags_cc = [
+      "-Wno-sign-compare",
+      "-Wno-conversion",
+    ]
   }
 }
