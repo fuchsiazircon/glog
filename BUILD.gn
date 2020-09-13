@@ -30,6 +30,7 @@
 config("glog_config") {
   visibility = [ ":*" ]
   include_dirs = [ "src" ]
+  cflags = [ "-Wno-conversion" ]
 }
 
 static_library("glog") {
@@ -47,10 +48,6 @@ static_library("glog") {
 
   if (current_os == "linux") {
     defines = [ "HAVE_SYSCALL_H" ]
-    cflags_cc = [
-      "-Wno-sign-compare",
-      "-Wno-conversion",
-    ]
+    cflags_cc = [ "-Wno-sign-compare" ]
   }
-  cflags = [ "-Wno-conversion" ]
 }
