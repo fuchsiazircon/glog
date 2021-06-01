@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3773f7cd_4960b7d6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-06-01T18:51:46Z",
+      "side": 1,
+      "message": "Please copy the canonical cobalt OWNERS file: https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/src/cobalt/OWNERS\n",
+      "revId": "d1ca34e2bbebbeef5c698256072ddf1222898f17",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
