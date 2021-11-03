@@ -43,7 +43,7 @@ static_library("glog") {
     "src/utilities.cc",
     "src/vlog_is_on.cc",
   ]
-  cflags = [ "-Wno-extra-semi" ]
+  configs += [ "//build/config:Wno-extra-semi" ]
   public_configs = [ ":glog_config" ]
   deps = [ "//third_party/gflags" ]
 
