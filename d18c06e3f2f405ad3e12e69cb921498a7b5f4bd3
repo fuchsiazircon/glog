@@ -16,6 +16,24 @@
       "message": "opposite",
       "revId": "d18c06e3f2f405ad3e12e69cb921498a7b5f4bd3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ef47e630_e58afb99",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 30935
+      },
+      "writtenOn": "2021-11-03T22:19:02Z",
+      "side": 1,
+      "message": "oh, this isn\u0027t saying what you are doing in this change",
+      "parentUuid": "ab10b4ce_016bafe0",
+      "revId": "d18c06e3f2f405ad3e12e69cb921498a7b5f4bd3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
