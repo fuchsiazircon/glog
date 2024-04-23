@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1cf262e9_1ca9ad43",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 25261
+      },
+      "writtenOn": "2024-04-23T20:34:07Z",
+      "side": 1,
+      "message": "Is there an autoroller for glog? Or does it need to be rolled manually?",
+      "revId": "9d160e518481dd191a6096824765951db91fbb40",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
