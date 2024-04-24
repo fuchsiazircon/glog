@@ -16,6 +16,23 @@
       "message": "Is there an autoroller for glog? Or does it need to be rolled manually?",
       "revId": "9d160e518481dd191a6096824765951db91fbb40",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0ee70697_410afba2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5275
+      },
+      "writtenOn": "2024-04-24T19:00:57Z",
+      "side": 1,
+      "message": "I see that you\u0027ve added owners-override, but I don\u0027t understand why the normal OWNERS aren\u0027t sufficient to review this CL.",
+      "revId": "9d160e518481dd191a6096824765951db91fbb40",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
