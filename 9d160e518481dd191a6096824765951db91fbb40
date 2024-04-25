@@ -50,6 +50,24 @@
       "message": "I don\u0027t think we have owners checking enabled in this repository at all.",
       "revId": "9d160e518481dd191a6096824765951db91fbb40",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "42e15d13_1909b502",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2024-04-25T18:35:08Z",
+      "side": 1,
+      "message": "It is rolled manually.",
+      "parentUuid": "1cf262e9_1ca9ad43",
+      "revId": "9d160e518481dd191a6096824765951db91fbb40",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
